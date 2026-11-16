@@ -1,0 +1,821 @@
+{
+  "root": "Assassin's Creed Shadows.app/Contents/Resources",
+  "total_bytes": 183186052295,
+  "items": [
+    {
+      "path": "DataMacOS_AnimusRoom.forge",
+      "size": 1015808,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_CrystalCave_56_dlc.forge",
+      "size": 450723840,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_CrystalCave_56_dlc_gi.forge",
+      "size": 49741824,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_CrystalCave_56_dlc_gi_patch_01.forge",
+      "size": 49545216,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_CrystalCave_56_dlc_metal.forge",
+      "size": 6914048,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_CrystalCave_56_dlc_nav.forge",
+      "size": 524288,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_CrystalCave_56_dlc_nav_patch_01.forge",
+      "size": 131072,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_CrystalCave_56_dlc_patch_01.forge",
+      "size": 26968064,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan.forge",
+      "size": 9333669888,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_ext.forge",
+      "size": 26178650112,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_ext_gi.forge",
+      "size": 9327443968,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_ext_gi_patch_01.forge",
+      "size": 1069809664,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_ext_patch_01.forge",
+      "size": 10379362304,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_ext_patch_02.forge",
+      "size": 1890680832,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_floor.forge",
+      "size": 664633344,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_metal.forge",
+      "size": 16220160,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_nav.forge",
+      "size": 3249111040,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_nav_patch_01.forge",
+      "size": 431161344,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_patch_01.forge",
+      "size": 898826240,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_patch_02.forge",
+      "size": 592347136,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound.forge",
+      "size": 98304,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_bra.forge",
+      "size": 130547712,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_bra_patch_01.forge",
+      "size": 107249664,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_bra_patch_02.forge",
+      "size": 163840,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_eng.forge",
+      "size": 129695744,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_eng_patch_01.forge",
+      "size": 55017472,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_eng_patch_02.forge",
+      "size": 163840,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_fre.forge",
+      "size": 122748928,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_fre_patch_01.forge",
+      "size": 100794368,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_fre_patch_02.forge",
+      "size": 163840,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_ger.forge",
+      "size": 133038080,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_ger_patch_01.forge",
+      "size": 109051904,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_ger_patch_02.forge",
+      "size": 163840,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_ita.forge",
+      "size": 142376960,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_ita_patch_01.forge",
+      "size": 117735424,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_ita_patch_02.forge",
+      "size": 196608,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_jap.forge",
+      "size": 141295616,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_jap_patch_01.forge",
+      "size": 73138176,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_jap_patch_02.forge",
+      "size": 196608,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_patch_01.forge",
+      "size": 6422528,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_spa.forge",
+      "size": 135102464,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_spa_patch_01.forge",
+      "size": 111443968,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_Japan_sound_spa_patch_02.forge",
+      "size": 196608,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_InfiniteVault_90_dlc.forge",
+      "size": 856555520,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_InfiniteVault_90_dlc_floor.forge",
+      "size": 7962624,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_InfiniteVault_90_dlc_gi.forge",
+      "size": 93061120,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_InfiniteVault_90_dlc_gi_patch_01.forge",
+      "size": 90963968,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_InfiniteVault_90_dlc_nav.forge",
+      "size": 26148864,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_InfiniteVault_90_dlc_nav_patch_01.forge",
+      "size": 6488064,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_InfiniteVault_90_dlc_patch_01.forge",
+      "size": 2719744,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_InfiniteVault_90_dlc_sound.forge",
+      "size": 1409024,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_InfiniteVault_90_dlc_sound_patch_01.forge",
+      "size": 32768,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_001_AnimusWorld_53_dlc.forge",
+      "size": 274956288,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_001_AnimusWorld_53_dlc_floor.forge",
+      "size": 327680,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_001_AnimusWorld_53_dlc_gi.forge",
+      "size": 13336576,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_001_AnimusWorld_53_dlc_gi_patch_01.forge",
+      "size": 13271040,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_001_AnimusWorld_53_dlc_metal.forge",
+      "size": 5636096,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_001_AnimusWorld_53_dlc_nav.forge",
+      "size": 2490368,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_001_AnimusWorld_53_dlc_nav_patch_01.forge",
+      "size": 1376256,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_001_AnimusWorld_53_dlc_patch_01.forge",
+      "size": 43089920,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_001_AnimusWorld_53_dlc_sound.forge",
+      "size": 12419072,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_001_AnimusWorld_53_dlc_sound_patch_01.forge",
+      "size": 32768,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_002_Rift02_54_dlc.forge",
+      "size": 391970816,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_002_Rift02_54_dlc_floor.forge",
+      "size": 425984,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_002_Rift02_54_dlc_gi.forge",
+      "size": 23199744,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_002_Rift02_54_dlc_gi_patch_01.forge",
+      "size": 22904832,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_002_Rift02_54_dlc_nav.forge",
+      "size": 819200,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_002_Rift02_54_dlc_nav_patch_01.forge",
+      "size": 458752,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_002_Rift02_54_dlc_patch_01.forge",
+      "size": 45481984,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_002_Rift02_54_dlc_sound.forge",
+      "size": 4030464,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_002_Rift02_54_dlc_sound_patch_01.forge",
+      "size": 196608,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_003_Rift_03_72_dlc.forge",
+      "size": 271843328,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_003_Rift_03_72_dlc_floor.forge",
+      "size": 884736,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_003_Rift_03_72_dlc_gi.forge",
+      "size": 21561344,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_003_Rift_03_72_dlc_gi_patch_01.forge",
+      "size": 32768,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_003_Rift_03_72_dlc_nav.forge",
+      "size": 13434880,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_003_Rift_03_72_dlc_nav_patch_01.forge",
+      "size": 131072,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_RED_Rift_Drop_003_Rift_03_72_dlc_patch_01.forge",
+      "size": 8060928,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_WhiteRoom.forge",
+      "size": 450068480,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_WhiteRoom_floor.forge",
+      "size": 131072,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_WhiteRoom_metal.forge",
+      "size": 655360,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_WhiteRoom_nav.forge",
+      "size": 1114112,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_WhiteRoom_nav_patch_01.forge",
+      "size": 131072,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_WhiteRoom_patch_01.forge",
+      "size": 80150528,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot.forge",
+      "size": 20683161600,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_metal.forge",
+      "size": 480935936,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_patch_01.forge",
+      "size": 11139284992,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_patch_02.forge",
+      "size": 10694688768,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound.forge",
+      "size": 6697713664,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_bra.forge",
+      "size": 1489764352,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_bra_patch_01.forge",
+      "size": 1254817792,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_bra_patch_02.forge",
+      "size": 292683776,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_eng.forge",
+      "size": 1472266240,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_eng_patch_01.forge",
+      "size": 1304035328,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_eng_patch_02.forge",
+      "size": 314212352,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_fre.forge",
+      "size": 1429241856,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_fre_patch_01.forge",
+      "size": 1204224000,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_fre_patch_02.forge",
+      "size": 282165248,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_ger.forge",
+      "size": 1533706240,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_ger_patch_01.forge",
+      "size": 1292697600,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_ger_patch_02.forge",
+      "size": 296353792,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_ita.forge",
+      "size": 1656717312,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_ita_patch_01.forge",
+      "size": 1387069440,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_ita_patch_02.forge",
+      "size": 297893888,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_jap.forge",
+      "size": 1572306944,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_jap_patch_01.forge",
+      "size": 1355317248,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_jap_patch_02.forge",
+      "size": 289439744,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_patch_01.forge",
+      "size": 941359104,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_spa.forge",
+      "size": 1578860544,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_spa_patch_01.forge",
+      "size": 1328545792,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_boot_sound_spa_patch_02.forge",
+      "size": 300351488,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00.forge",
+      "size": 2379186176,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_metal.forge",
+      "size": 35487744,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_patch_01.forge",
+      "size": 7335444480,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_bra.forge",
+      "size": 34144256,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_bra_patch_01.forge",
+      "size": 32768,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_bra_patch_02.forge",
+      "size": 32768,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_eng.forge",
+      "size": 33947648,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_eng_patch_01.forge",
+      "size": 32768,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_eng_patch_02.forge",
+      "size": 32768,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_fre.forge",
+      "size": 33423360,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_fre_patch_01.forge",
+      "size": 32768,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_fre_patch_02.forge",
+      "size": 32768,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_ger.forge",
+      "size": 33980416,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_ger_patch_01.forge",
+      "size": 32768,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_ger_patch_02.forge",
+      "size": 32768,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_ita.forge",
+      "size": 34144256,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_ita_patch_01.forge",
+      "size": 32768,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_ita_patch_02.forge",
+      "size": 32768,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_jap.forge",
+      "size": 34013184,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_jap_patch_01.forge",
+      "size": 32768,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_jap_patch_02.forge",
+      "size": 32768,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_spa.forge",
+      "size": 34111488,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_spa_patch_01.forge",
+      "size": 32768,
+      "kind": "file"
+    },
+    {
+      "path": "DataMacOS_shared_00_sound_spa_patch_02.forge",
+      "size": 32768,
+      "kind": "file"
+    },
+    {
+      "path": "ShaderData.bin",
+      "size": 180468754,
+      "kind": "file"
+    },
+    {
+      "path": "ar.lproj",
+      "size": 1369,
+      "kind": "dir"
+    },
+    {
+      "path": "benchmark",
+      "size": 3476697,
+      "kind": "dir"
+    },
+    {
+      "path": "de.lproj",
+      "size": 1297,
+      "kind": "dir"
+    },
+    {
+      "path": "dlc_20",
+      "size": 21000945664,
+      "kind": "dir"
+    },
+    {
+      "path": "en.lproj",
+      "size": 2379,
+      "kind": "dir"
+    },
+    {
+      "path": "es.lproj",
+      "size": 1303,
+      "kind": "dir"
+    },
+    {
+      "path": "fr.lproj",
+      "size": 1316,
+      "kind": "dir"
+    },
+    {
+      "path": "icon.icns",
+      "size": 343174,
+      "kind": "file"
+    },
+    {
+      "path": "it.lproj",
+      "size": 1307,
+      "kind": "dir"
+    },
+    {
+      "path": "ja.lproj",
+      "size": 1355,
+      "kind": "dir"
+    },
+    {
+      "path": "ko.lproj",
+      "size": 1296,
+      "kind": "dir"
+    },
+    {
+      "path": "localization.lang",
+      "size": 23,
+      "kind": "file"
+    },
+    {
+      "path": "mac_hardware_requirements.json",
+      "size": 9664,
+      "kind": "file"
+    },
+    {
+      "path": "macos_cursor_128.cur",
+      "size": 67646,
+      "kind": "file"
+    },
+    {
+      "path": "macos_cursor_32.cur",
+      "size": 4286,
+      "kind": "file"
+    },
+    {
+      "path": "macos_cursor_40.cur",
+      "size": 6782,
+      "kind": "file"
+    },
+    {
+      "path": "macos_cursor_48.cur",
+      "size": 9662,
+      "kind": "file"
+    },
+    {
+      "path": "macos_cursor_64.cur",
+      "size": 16958,
+      "kind": "file"
+    },
+    {
+      "path": "pl.lproj",
+      "size": 1290,
+      "kind": "dir"
+    },
+    {
+      "path": "pt.lproj",
+      "size": 1291,
+      "kind": "dir"
+    },
+    {
+      "path": "resources",
+      "size": 166671610,
+      "kind": "dir"
+    },
+    {
+      "path": "ru.lproj",
+      "size": 1458,
+      "kind": "dir"
+    },
+    {
+      "path": "splashscreen.png",
+      "size": 423500,
+      "kind": "file"
+    },
+    {
+      "path": "streaminginstall.ini",
+      "size": 29911,
+      "kind": "file"
+    },
+    {
+      "path": "videos",
+      "size": 10250954464,
+      "kind": "dir"
+    },
+    {
+      "path": "zh_CN.lproj",
+      "size": 1252,
+      "kind": "dir"
+    },
+    {
+      "path": "zh_TW.lproj",
+      "size": 1275,
+      "kind": "dir"
+    }
+  ]
+}

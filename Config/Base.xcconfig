@@ -1,0 +1,26 @@
+// 共享构建设置。个人配置（团队/包名）由 tools/ios_build.py 写到 Config/Local.xcconfig
+PRODUCT_NAME = ACShadows
+PRODUCT_BUNDLE_IDENTIFIER = dev.acshadows.ios
+DEVELOPMENT_TEAM =
+CODE_SIGN_STYLE = Automatic
+CODE_SIGN_ENTITLEMENTS = app/Host/ACShadows.entitlements
+INFOPLIST_FILE = app/Host/Info.plist
+GENERATE_INFOPLIST_FILE = NO
+SDKROOT = iphoneos
+// Catalyst 需要 macosx 出现在支持平台里，destination 才解析得到
+// （xcodebuild 的 destination 判定只看工程设置，命令行覆盖无效）
+SUPPORTED_PLATFORMS = iphoneos macosx
+SUPPORTS_MACCATALYST = YES
+IPHONEOS_DEPLOYMENT_TARGET = 17.0
+TARGETED_DEVICE_FAMILY = 2
+ARCHS = arm64
+CLANG_ENABLE_OBJC_ARC = YES
+CLANG_ENABLE_MODULES = YES
+LD_RUNPATH_SEARCH_PATHS = $(inherited) @executable_path/Frameworks
+ENABLE_USER_SCRIPT_SANDBOXING = YES
+// 只在 iPhoneOS 构建里把 MacCompat 作为链接依赖：这样它会在启动时（而不是等游戏
+// dlopen 之后）就成为独立镜像，其 __interpose 才能对之后加载的 scimitar 生效。
+// Catalyst 构建（sdk=macosx*）必须排除，那边 MacCompat 会和系统 AppKit 双份类冲突。
+FRAMEWORK_SEARCH_PATHS = $(inherited) $(SRCROOT)/build/game
+OTHER_LDFLAGS[sdk=iphoneos*] = $(inherited) -framework MacCompat -weak_framework TouchController
+#include? "Local.xcconfig"

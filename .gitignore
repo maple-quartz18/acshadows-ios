@@ -1,0 +1,12 @@
+build/
+*.xcuserstate
+.DS_Store
+derived/
+*.dylib
+!CoreBinder/*.dylib
+
+Config/Local.xcconfig
+.tmp-logs/
+__pycache__/
+*.pyc
+xcuserdata/

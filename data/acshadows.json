@@ -1,0 +1,69 @@
+{
+  "game": "Assassin's Creed Shadows",
+  "distribution": "macOS native (Ubisoft / Mac App Store build, ad-hoc signed)",
+  "bundle_id": "com.ubisoft.assassinscreed.Red.mobile",
+  "version": "1.0.35",
+  "bundle_version": "84.86",
+  "platform": "macos",
+  "lc_build_platform": 1,
+  "minimum_os": "15.0",
+  "architectures": ["arm64"],
+  "executables": [
+    {
+      "source": "Contents/MacOS/scimitar",
+      "macho_type": "MH_EXECUTE",
+      "size": 214476560,
+      "sha256": "0e9b30195cbd80ebb7562c8df72b49cbb8941e994620661039c68b27ad6efaea",
+      "text_sha256": "0f945a360096bce61cd8ccb7bfc2ec203969517e7a96f55c92ee72ff3fc710b7"
+    }
+  ],
+  "binaries": [
+    {
+      "source": "Contents/MacOS/libaegir_f.dylib",
+      "architecture": "arm64",
+      "size": 63412784,
+      "sha256": "ee9ae7856946799263456cad36a7e38887853ca68d045358edc093d0a88bf139",
+      "text_sha256": "01849baa68e99d89aa3dfe290b3755e33c9910dea2c36a42664676ca6f98ef89"
+    },
+    {
+      "source": "Contents/MacOS/libmemorywrapper_f.dylib",
+      "architecture": "arm64",
+      "size": 21072,
+      "sha256": "145eb6958734ea1416016555396a13a05e2ed5c1b5628322c0afefc9e3373af1",
+      "text_sha256": "33e07fb43c50d09459b6620f72575a523b747db13d566ed37878c7164002320e"
+    }
+  ],
+  "linked_frameworks": [
+    "AppKit", "Metal", "MetalFX", "QuartzCore", "CoreGraphics", "WebKit",
+    "libswiftMetal", "libswiftQuartzCore"
+  ],
+  "capabilities": {
+    "metal4": true,
+    "metalfx_temporal": true,
+    "metalfx_frame_interpolation": false,
+    "sdl": false,
+    "uikit": false,
+    "webkit_required": false,
+    "offline_path": true
+  },
+  "offline": {
+    "verified_on_macos": true,
+    "intercepts": [
+      "SCNetworkReachabilityGetFlags -> flags 0",
+      "nw_path_get_status -> nw_path_status_unsatisfied",
+      "connect() -> ECONNREFUSED for non-loopback"
+    ],
+    "evidence_strings": [
+      "offline mode",
+      "OFFLINE_HUB_UNAVAILABLE",
+      "OFFLINE_WEBSTORE_UNAVAILABLE",
+      "OfflineEventsCache"
+    ]
+  },
+  "resources": {
+    "inventory": "data/resources.json",
+    "entry_count": 163,
+    "total_bytes": 183180000000,
+    "note": "du 实测 170.6 GB；全量传输即可，无需裁剪"
+  }
+}

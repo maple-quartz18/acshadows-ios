@@ -1,0 +1,8 @@
+{
+  "game": "/Volumes/LexarSSD/Applications/Assassin's Creed Shadows.app",
+  "team": "YOUR_TEAM_ID",
+  "bundle_id": "dev.yourname.acshadows.ios",
+  "device": "",
+  "offline": true,
+  "resources_root": "Contents/Resources"
+}
